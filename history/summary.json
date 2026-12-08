@@ -12,7 +12,7 @@
     "uptimeYear": "99.93%",
     "time": 2271,
     "timeDay": 2302,
-    "timeWeek": 1715,
+    "timeWeek": 1760,
     "timeMonth": 1984,
     "timeYear": 2188,
     "dailyMinutesDown": {
@@ -35,7 +35,7 @@
     "uptimeYear": "99.93%",
     "time": 997,
     "timeDay": 1008,
-    "timeWeek": 665,
+    "timeWeek": 599,
     "timeMonth": 802,
     "timeYear": 947,
     "dailyMinutesDown": {
@@ -49,17 +49,19 @@
     "url": "https://bot.prdi.it/salute",
     "icon": "https://icons.duckduckgo.com/ip3/bot.prdi.it.ico",
     "slug": "bot-social",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 874,
-    "timeDay": 1089,
-    "timeWeek": 777,
-    "timeMonth": 874,
-    "timeYear": 874,
-    "dailyMinutesDown": {}
+    "time": 860,
+    "timeDay": 760,
+    "timeWeek": 751,
+    "timeMonth": 860,
+    "timeYear": 860,
+    "dailyMinutesDown": {
+      "2026-12-08": 0
+    }
   }
 ]
