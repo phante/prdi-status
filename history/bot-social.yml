@@ -1,7 +1,7 @@
 url: https://bot.prdi.it/salute
-status: up
-code: 200
-responseTime: 1089
-lastUpdated: 2026-12-08T07:59:11.897Z
+status: down
+code: 404
+responseTime: 430
+lastUpdated: 2026-12-08T16:44:04.154Z
 startTime: 2026-11-08T19:23:32.025Z
 generator: Upptime <https://github.com/upptime/upptime>
